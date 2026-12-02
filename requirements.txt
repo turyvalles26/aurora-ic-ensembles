@@ -1,0 +1,8 @@
+microsoft-aurora==2.0.1
+torch
+xarray
+zarr
+gcsfs
+numpy
+pandas
+matplotlib

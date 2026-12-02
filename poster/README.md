@@ -1,0 +1,2 @@
+- `poster_preview.png`: image of the poster
+- `poster.pdf`: print version (36 × 24 in, fonts embedded), made by `code/make_poster.py`
